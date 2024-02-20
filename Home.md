@@ -10,13 +10,15 @@ First you can select the osu!/Songs path by pressing manual search or use the au
 ## Finding your osu!/Songs directory:
 
 ### Manual search
-
-![Screenshot 2024-02-20 182045](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/c9abdb5b-b89e-4c1f-b34c-c7cf7dd0128a)
-
 Select the osu!/Songs path in the window.
+
+![Screenshot 2024-02-20 182714](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/704b3729-b5d7-439c-90ff-b1e40ac873e1)
+
 If you did everything correctly the path would appear in the middle like so:
 
-![Screenshot 2024-02-20 182045](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/7876e368-75e0-48db-978f-483194977a69)
+![Screenshot 2024-02-20 183048](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/8acede11-5330-432a-9107-b0557e13206f)
+
+
 
 ### Auto search
 
