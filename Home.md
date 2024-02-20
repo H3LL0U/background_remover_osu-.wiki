@@ -21,7 +21,9 @@ If you did everything correctly the path would appear in the middle like so:
 ### Auto search
 
 You can press on the auto search button to start the search for a possible osu directory
+
 ![Screenshot 2024-02-20 182341](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/e4079d4e-9790-4305-a6b3-970eda08dca0)
+
 after a bit it should appear in the middle like with manual search
 
 ##Storing and removing osu! backgrounds:
@@ -45,7 +47,9 @@ You can press "continue" and all of the backgrounds will be moved to another fol
 ###Removing backgrounds fully:
 
 You can press on settings and uncheck the "save the backgrounds" option
+
 ![Screenshot 2024-02-20 185132](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/d937b968-ec48-453a-a587-fd25de9045ef)
+
 after which you can proceed the same as with Storing the backgrounds
 
 
