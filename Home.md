@@ -7,7 +7,7 @@ First you can select the osu!/Songs path by pressing manual search or use the au
 ![Screenshot 2024-02-20 182045](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/44612ce6-ae42-4883-8632-6037cd8e1dcb)
 
 
-##Finding your osu!/Songs directory:
+## Finding your osu!/Songs directory:
 
 ### Manual search
 
@@ -26,7 +26,7 @@ You can press on the auto search button to start the search for a possible osu d
 
 after a bit it should appear in the middle like with manual search
 
-##Storing and removing osu! backgrounds:
+## Storing and removing osu! backgrounds:
 
 You can now select the path by pressing on it
 
@@ -40,11 +40,11 @@ You can now select the path by pressing on it
 
 ![Screenshot 2024-02-20 183849](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/58b4afe4-0cbf-4a7e-837e-ee1aa960e23d)
 
-###Stroring osu! backgrounds:
+### Stroring osu! backgrounds:
 
 You can press "continue" and all of the backgrounds will be moved to another folder. You can later restore the backgrounds by pressing restore backgrounds with the correctly specified osu!/Songs path
 
-###Removing backgrounds fully:
+### Removing backgrounds fully:
 
 You can press on settings and uncheck the "save the backgrounds" option
 
