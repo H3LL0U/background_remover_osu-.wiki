@@ -1,4 +1,9 @@
+# Disclaimer:
+
+## Please do not use the "change to selected background" feature it is currently in development!
+
 # How to use:
+
 
 let's say you want to remove all of your backgrounds, but you want to enable them later:
 First you can select the osu!/Songs path by pressing manual search or use the auto search feature
