@@ -30,13 +30,13 @@ after a bit it should appear in the middle like with manual search
 
 You can now select the path by pressing on it
 
-###If You selected the right path all of the images would appear in the log area like this:
+### If You selected the right path all of the images would appear in the log area like this:
 
 ![Screenshot 2024-02-20 183548](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/77bafbd0-c90a-4b14-a7a0-3d8e0d1039db)
 
-###If an incorrect path was selected one of the error messages will appear
+### If an incorrect path was selected one of the error messages will appear
 
-###For example:
+### For example:
 
 ![Screenshot 2024-02-20 183849](https://github.com/H3LL0U/background_remover_osu-/assets/151795050/58b4afe4-0cbf-4a7e-837e-ee1aa960e23d)
 
