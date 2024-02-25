@@ -1,7 +1,6 @@
 # Disclaimer:
 
-## Please do not use the "change to selected background" feature it is currently in development!
-
+## If you want to Apply custom backgrounds the maos will become unranked!
 # How to use:
 
 
